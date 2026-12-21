@@ -289,3 +289,38 @@ Aplikasi diharapkan dapat membantu pengelolaan kendaraan operasional secara lebi
 
 **VeloTrack – Vehicle Management System**  
 *Project Praktikum Object Oriented Programming (OOP)*
+
+
+## Dokumentasi Tampilan Aplikasi
+
+Berikut adalah beberapa tampilan dari aplikasi VeloTrack.
+
+### 1. Landing Page
+![Landing Page](docs/screenshots/Screenshot%202026-12-22%20040332.png)
+
+### 2. Halaman Login
+![Login](docs/screenshots/Screenshot%202026-12-22%20040343.png)
+
+### 3. Dashboard
+![Dashboard](docs/screenshots/Screenshot%202026-12-22%20040440.png)
+
+### 4. Data Kendaraan
+![Data Kendaraan](docs/screenshots/Screenshot%202026-12-22%20040449.png)
+
+### 5. Data Penanggung Jawab
+![Data PIC](docs/screenshots/Screenshot%202026-12-22%20040457.png)
+
+### 6. Pemeliharaan Kendaraan
+![Pemeliharaan](docs/screenshots/Screenshot%202026-12-22%20040510.png)
+
+### 7. Riwayat Servis
+![Riwayat Servis](docs/screenshots/Screenshot%202026-12-22%20040520.png)
+
+### 8. Biaya Operasional
+![Biaya Operasional](docs/screenshots/Screenshot%202026-12-22%20040528.png)
+
+### 9. Laporan
+![Laporan](docs/screenshots/Screenshot%202026-12-22%20040546.png)
+
+### 10. Profil dan Pengaturan
+![Profil](docs/screenshots/Screenshot%202026-12-22%20040554.png)
