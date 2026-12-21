@@ -1,0 +1,673 @@
+/* =====================================================
+   VELOTRACK - OPERATIONAL EXPENSES
+   Premium Modern Interface
+===================================================== */
+
+.operational-expense-page {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* PAGE HEADER */
+
+.operational-expense-page .vehicle-page-header {
+    margin-bottom: 0;
+}
+
+.operational-expense-page .vehicle-page-header h1 {
+    color: var(--text);
+    font-size: 25px;
+    font-weight: 800;
+    margin-top: 13px;
+}
+
+.operational-expense-page .vehicle-page-header p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* SUMMARY */
+
+.operational-expense-page .vehicle-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.operational-expense-page .vehicle-summary-card {
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.operational-expense-page .vehicle-summary-card span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.operational-expense-page .vehicle-summary-card h2 {
+    color: var(--text);
+    font-size: 21px;
+    font-weight: 800;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+.operational-expense-page .vehicle-summary-card p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+.operational-expense-page .vehicle-summary-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.operational-expense-page .vehicle-summary-icon.blue {
+    background: #eaf1ff;
+    color: #3974df;
+}
+
+.operational-expense-page .vehicle-summary-icon.green {
+    background: #e7f8ef;
+    color: #23965b;
+}
+
+.operational-expense-page .vehicle-summary-icon.orange {
+    background: #fff3e3;
+    color: #d88725;
+}
+
+/* TABLE CARD */
+
+.operational-expense-page .vehicle-table-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.operational-expense-page .vehicle-table-header {
+    padding: 23px 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.operational-expense-page .vehicle-table-header h2 {
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.operational-expense-page .vehicle-table-header p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* FILTER */
+
+.operational-expense-page .vehicle-filter-form {
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 11px;
+    border-bottom: 1px solid var(--border);
+}
+
+.operational-expense-page .vehicle-search {
+    flex: 1 1 240px;
+    min-width: 180px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 13px;
+    height: 42px;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.operational-expense-page .vehicle-search span {
+    color: var(--muted);
+    font-size: 20px;
+}
+
+.operational-expense-page .vehicle-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.operational-expense-page .vehicle-filter-form select {
+    min-width: 155px;
+    height: 42px;
+    padding: 0 12px;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.operational-expense-page .vehicle-filter-form button,
+.operational-expense-page .vehicle-filter-form a {
+    min-height: 42px;
+}
+
+/* TABLE */
+
+.operational-expense-page .vehicle-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.operational-expense-page .vehicle-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.operational-expense-page .vehicle-table th {
+    padding: 15px 17px;
+    text-align: left;
+    background: var(--surface-soft);
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    white-space: nowrap;
+}
+
+.operational-expense-page .vehicle-table td {
+    padding: 17px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.operational-expense-page .vehicle-table tbody tr:hover {
+    background: var(--surface-soft);
+}
+
+.operational-expense-page .vehicle-table td strong {
+    font-weight: 800;
+}
+
+.operational-expense-page .vehicle-action-group {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.operational-expense-page .vehicle-action-button {
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* EMPTY STATE */
+
+.operational-expense-page .vehicle-empty {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.operational-expense-page .vehicle-empty-icon {
+    font-size: 32px;
+    color: var(--muted);
+    margin-bottom: 13px;
+}
+
+.operational-expense-page .vehicle-empty strong {
+    display: block;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.operational-expense-page .vehicle-empty p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* DARK MODE */
+
+body.dark-mode .operational-expense-page .vehicle-summary-icon.blue {
+    background: rgba(59, 130, 246, .16);
+    color: #8bb4ff;
+}
+
+body.dark-mode .operational-expense-page .vehicle-summary-icon.green {
+    background: rgba(34, 197, 94, .15);
+    color: #75d99c;
+}
+
+body.dark-mode .operational-expense-page .vehicle-summary-icon.orange {
+    background: rgba(245, 158, 11, .15);
+    color: #f5bd70;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .operational-expense-page .vehicle-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .operational-expense-page .vehicle-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .operational-expense-page .vehicle-filter-form {
+        align-items: stretch;
+    }
+
+    .operational-expense-page .vehicle-search,
+    .operational-expense-page .vehicle-filter-form select {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+
+    .operational-expense-page .vehicle-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* PRIMARY ACTION BUTTON */
+
+.operational-expense-page .operational-add-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 0 20px;
+
+    background: var(--primary);
+    color: #ffffff;
+    border: 1px solid var(--primary);
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: all .2s ease;
+}
+
+.operational-expense-page .operational-add-button:hover {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.operational-expense-page .operational-add-button span {
+    font-size: 19px;
+    line-height: 1;
+}
+
+/* SEARCH BUTTON */
+
+.operational-expense-page .vehicle-filter-form button {
+    background: var(--primary);
+    color: #ffffff;
+    border: 1px solid var(--primary);
+    border-radius: 9px;
+    padding: 0 20px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.operational-expense-page .vehicle-filter-form button:hover {
+    background: var(--primary-hover);
+}
+
+
+/* =====================================================
+   OPERATIONAL EXPENSE FORM
+===================================================== */
+
+.operational-expense-page .vehicle-form-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.operational-expense-page .vehicle-form-card-header {
+    padding: 24px 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.operational-expense-page .vehicle-form-card-header h3 {
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.operational-expense-page .vehicle-form-card-header p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.operational-expense-page .vehicle-form-card form {
+    padding: 26px 28px;
+}
+
+.operational-expense-page .vehicle-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px 25px;
+}
+
+.operational-expense-page .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.operational-expense-page .form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.operational-expense-page .form-group label {
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.operational-expense-page .form-group label span {
+    color: #e05252;
+}
+
+.operational-expense-page .form-group input,
+.operational-expense-page .form-group select,
+.operational-expense-page .form-group textarea {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 14px;
+
+    background: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.operational-expense-page .form-group textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.operational-expense-page .form-group input:focus,
+.operational-expense-page .form-group select:focus,
+.operational-expense-page .form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(52, 127, 232, .10);
+}
+
+.operational-expense-page .form-group input::placeholder,
+.operational-expense-page .form-group textarea::placeholder {
+    color: var(--muted);
+}
+
+.operational-expense-page .form-error {
+    color: #e05252;
+    font-size: 11px;
+}
+
+/* FORM ACTIONS */
+
+.operational-expense-page .vehicle-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+}
+
+.operational-expense-page .vehicle-form-actions a,
+.operational-expense-page .vehicle-form-actions button {
+    min-height: 44px;
+    padding: 0 20px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.operational-expense-page .vehicle-form-actions .vehicle-primary-button {
+    background: var(--primary);
+    color: #ffffff;
+    border: 1px solid var(--primary);
+}
+
+.operational-expense-page .vehicle-form-actions .vehicle-primary-button:hover {
+    background: var(--primary-hover);
+}
+
+.operational-expense-page .vehicle-form-actions .vehicle-reset-button {
+    background: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* RESPONSIVE FORM */
+
+@media (max-width: 700px) {
+    .operational-expense-page .vehicle-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .operational-expense-page .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .operational-expense-page .vehicle-form-card form {
+        padding: 20px;
+    }
+
+    .operational-expense-page .vehicle-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .operational-expense-page .vehicle-form-actions a,
+    .operational-expense-page .vehicle-form-actions button {
+        width: 100%;
+    }
+}
+
+/* ACTION BUTTONS */
+
+.operational-expense-page .vehicle-action-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.operational-expense-page .vehicle-action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 58px;
+    min-height: 32px;
+    padding: 0 11px;
+
+    border-radius: 7px;
+    border: 1px solid transparent;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: all .2s ease;
+}
+
+.operational-expense-page .vehicle-action-button.view {
+    background: rgba(52, 127, 232, .12);
+    color: #4d91f5;
+    border-color: rgba(52, 127, 232, .18);
+}
+
+.operational-expense-page .vehicle-action-button.view:hover {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.operational-expense-page .vehicle-action-button.edit {
+    background: rgba(230, 154, 53, .12);
+    color: #e6a044;
+    border-color: rgba(230, 154, 53, .2);
+}
+
+.operational-expense-page .vehicle-action-button.edit:hover {
+    background: #d9912e;
+    color: #ffffff;
+}
+
+/* BACK BUTTON - DETAIL */
+
+.operational-expense-page .operational-back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 42px;
+    padding: 0 17px;
+
+    background: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: all .2s ease;
+}
+
+.operational-expense-page .operational-back-button:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+    transform: translateX(-2px);
+}
+
+.operational-expense-page .operational-back-button span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+/* RESET FILTER BUTTON */
+
+.operational-expense-page .vehicle-reset-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 42px;
+    padding: 0 17px;
+
+    background: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all .2s ease;
+}
+
+.operational-expense-page .vehicle-reset-button:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+/* DELETE ACTION BUTTON */
+
+.operational-expense-page .vehicle-action-button.delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 58px;
+    min-height: 32px;
+    padding: 0 11px;
+
+    background: rgba(220, 65, 65, .12);
+    color: #e36b6b;
+    border: 1px solid rgba(220, 65, 65, .2);
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.operational-expense-page .vehicle-action-button.delete:hover {
+    background: #dc4141;
+    color: #ffffff;
+}

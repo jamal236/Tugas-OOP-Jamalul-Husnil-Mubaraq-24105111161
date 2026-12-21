@@ -1,0 +1,293 @@
+/* =========================================
+   VELOTRACK - SERVICE HISTORIES
+   Premium Modern Design
+========================================= */
+
+.service-history-page {
+    width: 100%;
+    animation: vehicleFadeIn .45s ease;
+}
+
+/* PAGE HEADER */
+
+.service-history-page .vehicle-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 26px;
+}
+
+.service-history-page .vehicle-page-header h1 {
+    margin: 0 0 7px;
+    color: var(--text);
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.service-history-page .vehicle-page-header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* SUMMARY */
+
+.service-history-page .vehicle-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+    margin-bottom: 24px;
+}
+
+.service-history-page .vehicle-summary-card {
+    min-height: 110px;
+    justify-content: space-between;
+    padding: 22px;
+}
+
+.service-history-page .vehicle-summary-card h2 {
+    margin: 5px 0;
+    color: var(--text);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.service-history-page .vehicle-summary-card p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.service-history-page .vehicle-summary-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: rgba(59, 130, 246, .13);
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+/* TABLE HEADER */
+
+.service-history-page .vehicle-table-header {
+    padding: 23px;
+}
+
+.service-history-page .vehicle-table-header h2 {
+    font-size: 16px;
+}
+
+/* FILTER */
+
+.service-history-page .vehicle-filter-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.service-history-page .vehicle-search {
+    width: 260px;
+    height: 41px;
+}
+
+.service-history-page .vehicle-filter-form select {
+    min-width: 175px;
+    height: 41px;
+}
+
+.service-history-page .vehicle-filter-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 41px;
+    padding: 0 19px;
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.service-history-page .vehicle-filter-button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.service-history-page .vehicle-reset-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 41px;
+    padding: 0 13px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    transition: .2s ease;
+}
+
+.service-history-page .vehicle-reset-button:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* TABLE */
+
+.service-history-page .vehicle-table th {
+    padding: 16px;
+    font-size: 9px;
+}
+
+.service-history-page .vehicle-table td {
+    padding: 17px 16px;
+    font-size: 11px;
+}
+
+.service-history-page .vehicle-table td strong {
+    font-weight: 800;
+}
+
+.service-history-page .vehicle-action-button {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.service-history-page .vehicle-action-button:hover {
+    text-decoration: underline;
+}
+
+/* EMPTY STATE */
+
+.service-history-page .vehicle-empty {
+    padding: 55px 20px;
+}
+
+.service-history-page .vehicle-empty strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.service-history-page .vehicle-empty p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* DARK MODE */
+
+body.dark-mode .service-history-page .vehicle-summary-icon {
+    background: rgba(59, 130, 246, .17);
+    color: #8bb4ff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .service-history-page .vehicle-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .service-history-page .vehicle-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .service-history-page .vehicle-filter-form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .service-history-page .vehicle-search {
+        width: auto;
+        grid-column: 1 / -1;
+    }
+
+    .service-history-page .vehicle-filter-form select,
+    .service-history-page .vehicle-filter-button {
+        width: 100%;
+    }
+
+    .service-history-page .vehicle-reset-button {
+        grid-column: 1 / -1;
+    }
+}
+
+
+
+/* SUMMARY ICON COLORS */
+
+.service-history-page .vehicle-summary-icon.blue {
+    background: #eaf1ff;
+    color: #3974df;
+}
+
+.service-history-page .vehicle-summary-icon.green {
+    background: #e7f8ef;
+    color: #23965b;
+}
+
+body.dark-mode .service-history-page .vehicle-summary-icon.blue {
+    background: rgba(59, 130, 246, .16);
+    color: #8bb4ff;
+}
+
+body.dark-mode .service-history-page .vehicle-summary-icon.green {
+    background: rgba(34, 197, 94, .15);
+    color: #75d99c;
+}
+
+/* SERVICE HISTORY BACK BUTTON */
+
+.service-history-back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 20px;
+    min-height: 44px;
+
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all .2s ease;
+}
+
+.service-history-back-button span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.service-history-back-button:hover {
+    background: var(--surface-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-1px);
+}
+
+body.dark-mode .service-history-back-button {
+    background: var(--surface-soft);
+    color: var(--text);
+    border-color: var(--border);
+}
